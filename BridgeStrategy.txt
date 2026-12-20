@@ -1,0 +1,28 @@
+Major divisions: 
+
+# Attackers 
+* Opening bids 
+  * https://kwbridge.com/basics.htm
+* Responding to bids 
+  * https://kwbridge.com/basics.htm
+* LAW of Total Tricks  
+  * https://www.larryco.com/bridge-articles/law-of-total-tricks  
+
+- The play -- terms and phrases to know: ruffing, finessing, squeezing ... 
+- https://bridgebum.com/bridge_declarer_play.php
+- https://www.rpbridge.net/rpba.htm
+
+# Defenders
+Defense is the hardest part of Bridge. Here's somewhere to get started
+
+* Leading / Opening 
+  * https://kwbridge.com/leads.htm
+  * https://pi.math.cornell.edu/~belk/Leads.htm
+  * https://en.wikipedia.org/wiki/Opening_lead
+* Defensive signals (responses) 
+  * Attitude: partner leads: high (encourage) / low (discourage) 
+  * Count: attacker leads: High-low (even) / low-high (odd)
+  * Suit: when opening a hand, if bad suit, high = higher suit, low = lower suit 
+* https://www.bridgebum.com/bridge_defense.php
+* https://kwbridge.com/
+* https://www.advinbridge.com/this-week-in-bridge/471

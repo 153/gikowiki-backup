@@ -1,0 +1,35 @@
+Source code: https://github.com/153/wikiwikiwiki/
+
+### Security / Sanity: 
+
+- [x] Add captcha
+- [x] Log edits by IP address
+- [ ] Ratelimit page edits and possibly page creations
+- [ ] Add intentional XSS exploits for funny times.
+- [x] Anus
+
+### Nice things:
+
+- [x] Recent changes
+- [x] Make a backlink index
+- [x] Show popular & orphan pages
+- [x] Show page changelogs [^1]
+- [x] Cookies for "Author" field? [^2]
+- [x] SJIS tags 
+  - all \`code\` tags are now SJIS styled! `(˶ˆᗜˆ˵)`
+- [x] Link to Gikopoi BBS page for editing discussion on homepage?
+  - If you want something more involved, speak up
+- [x] "random page" button?
+  - I could also add a "random wanted page" if desired...
+- [x] Atom feed
+  - Perhaps later, a per-feed atom feed could be added.
+- [ ] Comments for revisions? 
+- [ ] "minor change" checkbox?
+- [ ] Tripcodes for "Author" field
+- [ ] Category index? [^3]
+  - You can just add a lister like CategoryMeta on a page, then CategoryMeta will backlink to every page that includes that string in its page data. If you are really bored, you can go through [all pages](/w/all) and manually tag food-related pages with CategoryFood and go from there.
+
+-----
+[^1]: Debating on this, sometimes it's nice to keep things ~~private~~ ==exclusive==.
+[^2]: A number of online diabetics / schizophrenics are violently opposed to cookies.
+[^3]: Similarly, it would be nice to have optional dropdown menus for each category of article.

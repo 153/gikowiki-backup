@@ -1,0 +1,8 @@
+Ranking of MarkUp Languages
+
+0. SexpCode / LispMark
+1. BbCode
+2. PlainText
+3. [[SJIS]]
+4. MarkDown
+5. reStructuredText

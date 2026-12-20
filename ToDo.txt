@@ -1,0 +1,16 @@
+### Security / Sanity: 
+
+- [x] Add captcha
+- [x] Log edits by IP address
+- [ ] Ratelimit page edits and possibly page creations
+- [ ] Add intentional XSS exploits for funny times.
+
+### Nice things:
+
+- [x] Recent changes
+- [ ] Make a backlink index
+- [ ] Make page changelogs [^1]
+- [ ] Atom feed?
+
+-----
+[^1]: Debating on this, sometimes it's nice to keep things private.

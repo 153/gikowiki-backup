@@ -1,0 +1,2 @@
+Freely Understood Nootropic Protocol.
+Every datagram starts with a u16 for the 'type' to select a 'parser'

@@ -1,0 +1,6 @@
+1. download a Torrent client that supports RSS feeds (eg utorrent 2.2.1, ktorrent)
+2. look for a series on https://nyaa.si/ and sort results by seeders
+    - If the series isn't finished yet, narrow down the search by adding a fansub group and a resolution, eg https://nyaa.si/?f=0&c=0_0&q=dandadan+subsplease+720p
+    - Then click the [RSS button](https://nyaa.si/?page=rss&q=dandadan+subsplease+720p&c=0_0&f=0) at the top and paste that in your Torrent client's "feeds" 
+3. enjoy downloading either the entire series of anime, or downloading new anime episodes as they come out
+4. Watch in MPC-BE or VLC on Windows for best results

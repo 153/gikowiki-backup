@@ -1,0 +1,23 @@
+The SeaCity Institute of Technology (SCIT) was founded by alumni of the SageruAcademy and GoatseAcademy, as a research institution dedicated towards ~~world domination~~ the benefit of the scientific community.
+
+## Lecture Hours
+|Course #|Description|Instructor|Time|
+|--------|-----------|----------|----|
+|1.337   |Modem emulation in ToolCommandLanguage|Dr. TaoCana|7:30|
+|3.453D  |Analysis of [[Lil_B]] through Gematria|Dr. [[Akai]] Nes|10:30|
+|3.M4C5  |EmacsLisp for Real-time systems|Dr. GyudonAddict|14:00|
+|6.001   |[[SICP]]|Dr. GeraldJaySussman|18:00|
+
+## Professors
+* Dr. [[Akai]] Nes, PhD
+* Dr. GyudonAddict, PhD
+* Dr. TaoCana, PhD
+
+## Active research programs
+* Cudderology
+* LispMachine'ry
+* Telephony
+* BasedWorld
+* TimeTravel
+
+## [Visit the lecture hall](https://play.gikopoi.com/?roomid=school_pc)

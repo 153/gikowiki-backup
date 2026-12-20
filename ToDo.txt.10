@@ -1,0 +1,20 @@
+### Security / Sanity: 
+
+- [x] Add captcha
+- [x] Log edits by IP address
+- [ ] Ratelimit page edits and possibly page creations
+- [ ] Add intentional XSS exploits for funny times.
+- [ ] Anus
+
+### Nice things:
+
+- [x] Recent changes
+- [x] Make a backlink index
+- [x] Show popular & orphan pages
+- [ ] Show page changelogs [^1]
+- [ ] Edit comments?
+- [ ] Cookies for "Author" field?
+- [ ] Atom feed?
+
+-----
+[^1]: Debating on this, sometimes it's nice to keep things private.

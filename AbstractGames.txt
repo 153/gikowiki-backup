@@ -1,0 +1,11 @@
+An index of Giko's beloved Abstract Games for NetPlay
+
+* ChessGame -- it's chess, you know?
+* GoGame -- a daoist masterpiece 
+* GipfProject-- an ambitious 7 game project involving pushing, stacking, jumping
+
+To be explored:
+
+* TakGame -- recognized and celebrated connection game 
+* HomeWorlds -- a LooneyPyramids game 
+* Christian Freeling's [Mindsports](https://mindsports.nl/index.php/arena)

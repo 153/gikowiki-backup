@@ -1,0 +1,12 @@
+![](https://sageru.org/img/sageru-irc-banner.png)
+
+Homepage : https://sageru.org/irc/
+
+SageruIrc on this article:
+
+```
+07:57:55 < test> https://wiki.gikopoi.com/w/SageruIrc
+07:57:56 < Anonymous> ⤷ WWW: SageruIrc
+07:58:17 < test> what should i say here
+08:09:39 < Anonymous> sageru -_-
+```

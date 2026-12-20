@@ -1,0 +1,21 @@
+NOTE: All output is HomoJson. RacketLang needs a HomoJson parser and HTTP libraries to snarf the data! 
+
+instance  
+https://freebeerextremist.com/
+
+endpoint  
+/api/v1/accounts/:id/statuses 
+
+@gikobot@poa.st -> https://freebeerextremist.com/users/$Ax3bFZjXU8bpmF0rzs  
+-> https://freebeerextremist.com/api/v1/accounts/Ax3bFZjXU8bpmF0rzs/statuses  
+(0 - 19)
+
+grab ID of last post... 
+
+https://freebeerextremist.com/api/v1/accounts/Ax3bFZjXU8bpmF0rzs/statuses?max_id=B9Y6NnZ9GLbxGT9zoe
+
+gran ID of last post... 
+
+https://freebeerextremist.com/api/v1/accounts/Ax3bFZjXU8bpmF0rzs/statuses?max_id=B9Np56hsET1aKD8yES
+
+...

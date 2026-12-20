@@ -1,0 +1,34 @@
+```
+Level 1 Thief
+HP : 4
+THACO: 19
+AC:    6 (Leather; dex bonus)
+GP: 130
+
+STR - 11 
+DEX - 13 
+CON - 12 
+INT - 12 
+WIS - 10 
+CHA - 7  
+
+Skills:
+* Back-stab: attack unaware opponent from behind +4 bonus, double damage 
+* Climb sheer surface: 87%
+* Find/remove traps: 10% 
+* Hear noise: 1-2
+* Hide in shadows: 10% 
+* Move silently: 20% 
+* Open locks: 15% 
+* Pick pockets: 20% 
+
+Short sword:  1d6
+Short bow: 1d6  (+1 attack roll) 
+2x daggers: 1d4 
+Leather armor: 7 AC
+20 arrows
+
+```
+
+CategoryDnd
+PlayerSheet

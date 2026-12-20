@@ -1,0 +1,1 @@
+The preferred implementation language of GikoPoi, contrary to the popular belief that this spot is taken by the obtuse and unintuitive JavaScript, or the sneaky slithering PythonLanguage.

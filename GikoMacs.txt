@@ -1,0 +1,6 @@
+The next generation of GikoPoi, written by ExpertProgrammers to address the limiting issues of BarGikopoi and GikoPoiPoi, having been written in inferior dialects of JavaScript.
+
+Features of Gikomacs:
+* Scriptable in EmacsLisp
+* Documentation
+* More API

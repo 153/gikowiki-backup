@@ -1,0 +1,9 @@
+.. toc::
+
+## Mindfulness of Death
+* [Vimuttimagga](https://edhamma.github.io/vism/latex/vimm/ch-13.html#a0000000237)
+* [Visuddhimagga](https://edhamma.github.io/vism/latex/html/ch-14.html#a0000000180)
+
+## Mindfulness of the Body
+* [Vimuttimagga](https://edhamma.github.io/vism/latex/vimm/ch-13.html#a0000000239)
+* [Visuddhimagga](https://edhamma.github.io/vism/latex/html/ch-14.html#a0000000193)

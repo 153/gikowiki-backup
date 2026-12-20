@@ -1,0 +1,13 @@
+Some board games translate better than others to chat-based services (eg Fediverse). 
+
+Games that do not depend on secret moves (eg, cribbage) are probably better while games that allow secret knowledge (eg, Mahjong, Bridge, Uno) are probably acceptable.
+
+### Work in progress:
+* Connect 4 
+
+### Finished: 
+- Chess -- https://castling.club/
+
+### Potentials for the future?
+* Backgammon
+* Gipf?

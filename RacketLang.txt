@@ -1,0 +1,7 @@
+The Racket Lang is a 3 part cocktail invented in Timur Leste by a tribe of NomadicWizard's. It consists of the following ingredients:  
+
+* 1 part cold brew black tea
+* 1 part lager, fridge chilled
+* 1 lemon slice, opt. 1 tsp lemon juice 
+
+At ~3% ABV, the Racket Lang is a wonderfully refreshing cocktail on those HotSummerNights.

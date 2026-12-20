@@ -1,0 +1,21 @@
+WebSeries that acts as an _IllustratedPrimer_ for all the little nooblets that want to be EliteHackers.
+
+1280x720 @ 30fps
+
+Format: Intersperse a few minutes of documentary coverage of the history of hacking/phreaking/computing with technical tutorials and demonstrations & fun discussion.
+
+Don't dumb it down to the point where it's boring and stupid, anyone confused will learn what it means.
+
+Information:
+* History of PhonePhreaking
+* ManufacturingOfConsent (stop watching YouTube and playing FortNite dummy)
+* FreeSoftware
+* FindingInformation (RTFM, alternative SearchEngine, LibraryGenesis, InternetArchive)
+
+Demonstration:
+* InternetRelayChat
+* BitTorrent (for DevuanLinux iso)
+* Installing and using a UnixSystem (DevuanLinux seems like the best balance here)
+* Mapping NetInfrastructure (Ping & TraceRoute, DomainNameSystem, IanaAllocations, WhoIs)
+* Programming a GikoBot (demo ReverseEngineering of the api & programming in LuaLanguage)
+* Compiling and installing LibreFirmware & OperatingSystem on a RiscV SingleBoardComputer.

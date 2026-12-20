@@ -1,0 +1,22 @@
+Are your socials COOL and FREE? We've gathered up a list of COOL FREE SOCIAL MEDIA used by VeryImportantPeople to communicate with each other.
+
+The requisite for being on this list is the protocol and/or software must be simultaneously COOL[^1] and FREE[^2]. Anything not on this list must be assumed as UncoolNonfreeSocials.
+
+## List of COOL FREE SOCIALS:
+
+* FediVerse[^3]
+* XtensibleMessagingPresenceProtocol
+* MatrixProtocol[^4]
+* DeltaChat
+* InternetRelayChat
+* GikoPoi
+
+--------------
+
+[^1]: It must be approved by, and ideally used by a majority of VeryImportantPeople. UnCOOL socials tend to be spearheaded by the WrongPeople. Common features of UNCOOL socials include suppression of FreeSpeech and FreeAssociation, and excessive presence of moderators who DoItForFree.
+
+[^2]: For something based on a protocol, that protocol should be FREE and OPEN. As for client software, it should always be FreeSoftware, regardless of the underlying protocol.
+
+[^3]: It should be noted that while nearly all FediVerse instances are FREE, that does not necessarily make them COOL. In fact, most of them are very UnCOOL. See the FediVerse article for a list of COOL instances.
+
+[^4]: Is it cool? Discuss

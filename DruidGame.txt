@@ -1,0 +1,26 @@
+by Cameron Browne 
+
+Game description and rules: https://cambolbro.com/games/druid/
+
+## DIY Lego version
+
+[image](https://boardgamegeek.com/image/681219/druid)
+
+* 22x22 baseplate
+* Game border : 
+* 2x 1x4 in each color 
+* 4x 1x3 in each color 
+* 4x 1x1 black 
+* Game floor :
+* 100x 2x2 white
+* total: 121 pieces
+
+Glue together. Next, per [game author's guideline's](https://boardgamegeek.com/thread/93355/number-of-pawns),
+
+* 40x 2x2 in each color (*Sarsens*)
+* 20x 6x2 in each color (*Lintels*) 
+* total: 120 pieces 
+
+... which AI suggests should cost under $50 for the full set. 
+
+So what are you waiting for?

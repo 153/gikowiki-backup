@@ -1,0 +1,27 @@
+Sauce: http://l4cs.jpn.org/gikopoi/doc/topic/devblog.html
+
+# Characters
+* Petsuki  -- ripped thanks to work of Akai 
+* http://henta.blog38.fc2.com/ -- Some of these have been remade by team bif, eg devil shii, glasses gikos 
+
+# Maps 
+## headquarters 
+http://l4cs.jpn.org/gikopoi/doc/topic/data/blog_30_05.jpg  
+* blog_30_05.jpg 
+* grid: 8x8 
+* origin: -39, 229 
+* need table/printer "objects"
+
+## bedroom 
+http://l4cs.jpn.org/gikopoi/doc/topic/data/blog_30_02.jpg  
+* blog_30_02.jpg
+* grid: 6x7 (nice)
+* origin: 1, 263
+* need table, desk, tv as "objects" 
+
+## event hall 
+http://l4cs.jpn.org/gikopoi/doc/topic/data/blog_30_12.jpg  
+* blog_30_12.jpg
+* grid: 3x6 
+* origin: 110, 301
+* object: we already have them all except 0,5 fence
